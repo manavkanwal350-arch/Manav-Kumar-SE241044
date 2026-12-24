@@ -1,0 +1,11 @@
+{
+  "name": "devops-assignment",
+  "version": "1.0.0",
+  "description": "DevOps Assignment 01 - CI/CD Pipeline",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "author": "Manav Kumar",
+  "license": "ISC"
+}
